@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pouchly</string>
+    <string name="brand_sub">Workspace rakun</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_models">Model</string>
+    <string name="nav_mcp">Server MCP</string>
+    <string name="nav_keys">Kunci API</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="new_chat">Chat baru</string>
+</resources>

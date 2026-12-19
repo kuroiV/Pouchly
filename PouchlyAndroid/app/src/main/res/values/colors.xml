@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pouchly_bg">#141517</color>
+    <color name="pouchly_surface_2">#222429</color>
+    <color name="pouchly_accent">#E08A4F</color>
+</resources>
